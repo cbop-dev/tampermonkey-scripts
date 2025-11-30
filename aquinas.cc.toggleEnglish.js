@@ -4,8 +4,8 @@
 // @version      2025-11-30
 // @description  Show/Hide the English columns on aquinas.cc. Useful for copy/pasting blocks of text.
 // @author       https://github.com/cbop-dev
-// @match         https://aquinas.cc/*
-// @match         https://*.aquinas.cc/*
+// @match         http*://aquinas.cc/*
+// @match         http*://*.aquinas.cc/*
 // @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 // @run-at       context-menu
 // @grant        none
